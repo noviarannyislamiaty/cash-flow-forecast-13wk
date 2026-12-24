@@ -1,0 +1,81 @@
+{
+  "as_of": "2026-12-28",
+  "backtest": {
+    "origins": 8,
+    "mae_days_model": 6.691823528745035,
+    "mae_days_naive": 12.78247892744263,
+    "weekly_mae_model": 11109.783557692308,
+    "weekly_mae_naive": 18845.92317307692,
+    "mae_days_improvement_pct": 47.64846813571977,
+    "weekly_mae_improvement_pct": 41.049406517990995
+  },
+  "scenarios": {
+    "Base": {
+      "scenario": "Base",
+      "ending_cash": 36231.32299742848,
+      "lowest_closing_cash": 24999.999999999996,
+      "lowest_week": "W1 28 Dec",
+      "peak_credit_balance": 43718.3823076923,
+      "weeks_with_draw": 2,
+      "weeks_below_min": 0,
+      "total_receipts": 430975.36600000004,
+      "total_disbursements": 423244.04300257156,
+      "discounts_taken": 0,
+      "discount_savings": 0.0,
+      "interest_paid": 235.043002571577
+    },
+    "Downside": {
+      "scenario": "Downside",
+      "ending_cash": 25000.0,
+      "lowest_closing_cash": 24999.999999999996,
+      "lowest_week": "W1 28 Dec",
+      "peak_credit_balance": 43718.3823076923,
+      "weeks_with_draw": 6,
+      "weeks_below_min": 0,
+      "total_receipts": 394935.6588,
+      "total_disbursements": 423433.24253986374,
+      "discounts_taken": 0,
+      "discount_savings": 0.0,
+      "interest_paid": 424.242539863766
+    },
+    "Upside": {
+      "scenario": "Upside",
+      "ending_cash": 44274.360606878705,
+      "lowest_closing_cash": 25000.0,
+      "lowest_week": "W2 04 Jan",
+      "peak_credit_balance": 4543.282307692294,
+      "weeks_with_draw": 1,
+      "weeks_below_min": 0,
+      "total_receipts": 438812.72685,
+      "total_disbursements": 423038.3662431213,
+      "discounts_taken": 0,
+      "discount_savings": 0.0,
+      "interest_paid": 29.36624312130175
+    }
+  },
+  "monte_carlo": {
+    "n_sims": 2000,
+    "seed": 7,
+    "week13_net_position": {
+      "P10": -1214.9089651692423,
+      "P50": 26501.041341579712,
+      "P90": 53985.80233037138
+    },
+    "week13_closing_cash": {
+      "P10": 25000.0,
+      "P50": 27524.298506240197,
+      "P90": 53985.80233037138
+    },
+    "max_weekly_prob_below_min_cash": 0.0165,
+    "prob_credit_draw_week1": 0.969,
+    "p90_peak_credit_balance": 52218.1023076923
+  },
+  "files": [
+    "forecast_base.csv",
+    "backtest.csv",
+    "cash_flow_forecast_13wk.xlsx",
+    "cash_runway_fan_chart.png",
+    "receipts_vs_disbursements.png",
+    "backtest_mae.png"
+  ]
+}

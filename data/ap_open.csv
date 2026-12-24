@@ -1,0 +1,31 @@
+bill_id,vendor,category,bill_date,due_date,amount,discount_pct,discount_days
+BILL0001,Ashgrove Timber Supply (fictional),Materials,2026-11-30,2026-12-30,8026.75,0.02,10
+BILL0002,Ashgrove Timber Supply (fictional),Materials,2026-11-25,2026-12-25,4950.24,0.02,10
+BILL0003,Ashgrove Timber Supply (fictional),Materials,2026-12-10,2027-01-09,5634.94,0.02,10
+BILL0004,Ashgrove Timber Supply (fictional),Materials,2026-12-13,2027-01-12,6572.97,0.02,10
+BILL0005,Ashgrove Timber Supply (fictional),Materials,2026-12-03,2027-01-02,5105.79,0.02,10
+BILL0006,Ashgrove Timber Supply (fictional),Materials,2026-12-19,2027-01-18,6124.34,0.02,10
+BILL0007,Ferncliff Hardware (fictional),Materials,2026-12-04,2027-01-03,7284.06,0.0,0
+BILL0008,Ferncliff Hardware (fictional),Materials,2026-12-01,2026-12-31,5560.58,0.0,0
+BILL0009,Ferncliff Hardware (fictional),Materials,2026-12-22,2027-01-21,4327.6,0.0,0
+BILL0010,Ferncliff Hardware (fictional),Materials,2026-12-22,2027-01-21,6040.86,0.0,0
+BILL0011,Mistral Finishes (fictional),Materials,2026-12-22,2027-02-05,8447.38,0.015,15
+BILL0012,Mistral Finishes (fictional),Materials,2026-12-16,2027-01-30,4390.62,0.015,15
+BILL0013,Mistral Finishes (fictional),Materials,2026-11-21,2027-01-05,3589.74,0.015,15
+BILL0014,Mistral Finishes (fictional),Materials,2026-12-24,2027-02-07,6350.99,0.015,15
+BILL0015,Cobble Lane Haulage (fictional),Subcontractors,2026-12-23,2027-01-06,3901.44,0.0,0
+BILL0016,Cobble Lane Haulage (fictional),Subcontractors,2026-12-19,2027-01-02,3619.71,0.0,0
+BILL0017,Cobble Lane Haulage (fictional),Subcontractors,2026-12-22,2027-01-05,4564.38,0.0,0
+BILL0018,Cobble Lane Haulage (fictional),Subcontractors,2026-12-26,2027-01-09,5173.08,0.0,0
+BILL0019,Cobble Lane Haulage (fictional),Subcontractors,2026-12-25,2027-01-08,3797.02,0.0,0
+BILL0020,Tidewater Utilities (fictional),Utilities,2026-12-10,2026-12-31,1567.49,0.0,0
+BILL0021,Tidewater Utilities (fictional),Utilities,2026-12-10,2026-12-31,698.32,0.0,0
+BILL0022,Tidewater Utilities (fictional),Utilities,2026-12-16,2027-01-06,1254.21,0.0,0
+BILL0023,Tidewater Utilities (fictional),Utilities,2026-12-06,2026-12-27,1341.18,0.0,0
+BILL0024,Tidewater Utilities (fictional),Utilities,2026-12-16,2027-01-06,912.53,0.0,0
+BILL0025,Lantern Joinery Subcontract (fictional),Subcontractors,2026-11-28,2026-12-28,3991.06,0.01,7
+BILL0026,Lantern Joinery Subcontract (fictional),Subcontractors,2026-12-09,2027-01-08,4697.94,0.01,7
+BILL0027,Lantern Joinery Subcontract (fictional),Subcontractors,2026-12-17,2027-01-16,4311.48,0.01,7
+BILL0028,Lantern Joinery Subcontract (fictional),Subcontractors,2026-11-28,2026-12-28,2280.58,0.01,7
+BILL0029,Lantern Joinery Subcontract (fictional),Subcontractors,2026-12-27,2027-01-26,6739.3,0.01,7
+BILL0030,Lantern Joinery Subcontract (fictional),Subcontractors,2026-12-20,2027-01-19,3622.42,0.01,7

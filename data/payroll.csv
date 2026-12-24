@@ -1,0 +1,12 @@
+pay_date,category,amount
+2027-01-01,Payroll,21400.0
+2027-01-15,Payroll,21550.0
+2027-01-22,Payroll taxes,6900.0
+2027-01-29,Payroll,21700.0
+2027-02-12,Payroll,21850.0
+2027-02-22,Payroll taxes,6900.0
+2027-02-26,Payroll,22000.0
+2027-03-12,Payroll,22150.0
+2027-03-22,Payroll taxes,6900.0
+2027-03-26,Payroll,22300.0
+2027-04-22,Payroll taxes,6900.0
